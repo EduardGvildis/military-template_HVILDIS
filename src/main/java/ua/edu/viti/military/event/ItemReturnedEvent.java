@@ -12,7 +12,7 @@ public class ItemReturnedEvent extends ApplicationEvent {
     private final String itemName;
     private final Integer quantity;
     private final String performedBy;
-    private final LocalDateTime timestamp;
+    private final LocalDateTime eventTime; // 👈 інша назва
 
     public ItemReturnedEvent(Object source, Long itemId, String itemName,
                              Integer quantity, String performedBy) {
@@ -21,6 +21,6 @@ public class ItemReturnedEvent extends ApplicationEvent {
         this.itemName = itemName;
         this.quantity = quantity;
         this.performedBy = performedBy;
-        this.timestamp = LocalDateTime.now();
+        this.eventTime = LocalDateTime.now();
     }
 }

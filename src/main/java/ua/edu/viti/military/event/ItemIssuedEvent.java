@@ -14,7 +14,7 @@ public class ItemIssuedEvent extends ApplicationEvent {
     private final Integer quantity;
     private final String recipientName;
     private final String performedBy;
-    private final LocalDateTime timestamp;
+    private final LocalDateTime  issuedAt;
 
     public ItemIssuedEvent(Object source, SupplyItems item, Integer quantity,
                            String recipientName, String performedBy) {
@@ -24,6 +24,6 @@ public class ItemIssuedEvent extends ApplicationEvent {
         this.quantity = quantity;
         this.recipientName = recipientName;
         this.performedBy = performedBy;
-        this.timestamp = LocalDateTime.now();
+        this.issuedAt = LocalDateTime.now();
     }
 }

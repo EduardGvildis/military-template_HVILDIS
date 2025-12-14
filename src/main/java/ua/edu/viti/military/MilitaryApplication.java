@@ -13,7 +13,11 @@ import java.util.TimeZone;
 public class MilitaryApplication {
 
     public static void main(String[] args) {
-        TimeZone.setDefault(TimeZone.getTimeZone("Europe/Kyiv"));
-        SpringApplication.run(MilitaryApplication.class, args);
+        try {
+            TimeZone.setDefault(TimeZone.getTimeZone("Europe/Kyiv"));
+            SpringApplication.run(MilitaryApplication.class, args);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 }
